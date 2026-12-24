@@ -170,6 +170,14 @@ label.check{flex-direction:row!important;align-items:center;gap:6px!important}
   .sidebar{width:auto;position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:0}
 }
 
+/* ── 로그인 ────────────────────────────── */
+.login h1{overflow-wrap:anywhere}
+.login .btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+@media (max-width:800px),(pointer:coarse){
+  .login.narrow{margin-top:32px}
+  .login input,.login .btn{min-height:44px;font-size:16px}
+}
+
 /* ── 인쇄 (마지막에 둬야 위 규칙을 덮어씀) ── */
 @media print{
   .no-print{display:none!important}
