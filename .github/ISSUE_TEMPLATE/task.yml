@@ -1,0 +1,24 @@
+name: AI 직원에게 맡길 작업
+description: 등록한 뒤 ai-ready 라벨을 붙이면 작업이 시작됩니다.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 무엇을 만들까요?
+      placeholder: 상품 목록 페이지. 카테고리, 가격, 재고로 필터링.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 기준
+      placeholder: |
+        - 필터 3개를 함께 적용할 수 있다
+        - 모바일에서 가로 스크롤이 없다
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: 참고 자료와 제외할 것
+      description: Figma 링크, 참고 사이트, 건드리면 안 되는 부분
