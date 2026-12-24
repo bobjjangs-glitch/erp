@@ -44,13 +44,13 @@ if (is_post()) {
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>로그인</title>
 <link rel="stylesheet" href="assets/style.css"></head>
-<body><main class="container narrow">
+<body><main class="container narrow login">
 <h1><?= h(cfg('app.name', 'ERP')) ?></h1>
-<?php if ($err): ?><div class="flash err"><?= h($err) ?></div><?php endif; ?>
+<?php if ($err): ?><div id="login-err" class="flash err" role="alert"><?= h($err) ?></div><?php endif; ?>
 <form method="post" class="card form-stack">
   <?= csrf_field() ?>
-  <label>아이디<input name="login_id" required maxlength="30" autofocus autocomplete="username"></label>
-  <label>비밀번호<input type="password" name="password" required autocomplete="current-password"></label>
+  <label>아이디<input name="login_id" required maxlength="30" autofocus autocomplete="username"<?= $err ? ' aria-describedby="login-err"' : '' ?>></label>
+  <label>비밀번호<input type="password" name="password" required autocomplete="current-password"<?= $err ? ' aria-describedby="login-err"' : '' ?>></label>
   <button class="btn btn-primary" type="submit">로그인</button>
 </form>
 </main></body></html>
